@@ -1,2 +1,0 @@
-These pages still have blanks. Fill them in site.json and run build.py again:
-- effective_date
